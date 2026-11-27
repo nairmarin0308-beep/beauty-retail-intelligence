@@ -4,7 +4,7 @@ A portfolio project about a fictional Colombian retailer that sells skincare and
 
 ## Project status
 
-Stage 3: data exploration, cleaning, and validation complete. Exploratory analysis is planned for a later stage.
+Stage 5: exploratory analysis and business KPIs complete. SQL analysis is planned for a later stage.
 
 ## Setup on Windows
 
@@ -78,3 +78,7 @@ Each issue uses a separate set of original rows. Exact duplicates are copied fro
 ## Clean the data
 
 Open `notebooks/01_data_cleaning.ipynb` with the project kernel and run all cells after generating the raw CSV. The notebook writes `data/processed/transactions_clean.csv` and `data/processed/transactions_rejected.csv`. The rejection log includes the source CSV line and the reason each row was excluded. Both outputs can be regenerated locally.
+
+## Explore sales and business KPIs
+
+After cleaning the data, open `notebooks/02_exploratory_analysis.ipynb` with the project kernel and run all cells. The notebook uses the clean CSV and explains the financial formulas, monthly comparisons, and business findings. It exports six charts to `reports/figures/`.
