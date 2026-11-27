@@ -4,7 +4,7 @@ A portfolio project about a fictional Colombian retailer that sells skincare and
 
 ## Project status
 
-Stage 2: synthetic data generation complete. Cleaning and analysis are planned for later stages.
+Stage 3: data exploration, cleaning, and validation complete. Exploratory analysis is planned for a later stage.
 
 ## Setup on Windows
 
@@ -74,3 +74,7 @@ The simulation uses higher demand in November and December, repeat customers, di
 | Exact duplicate rows appended at the end | 35 |
 
 Each issue uses a separate set of original rows. Exact duplicates are copied from otherwise valid rows. The generated CSV is ignored by Git and can be rebuilt from the script.
+
+## Clean the data
+
+Open `notebooks/01_data_cleaning.ipynb` with the project kernel and run all cells after generating the raw CSV. The notebook writes `data/processed/transactions_clean.csv` and `data/processed/transactions_rejected.csv`. The rejection log includes the source CSV line and the reason each row was excluded. Both outputs can be regenerated locally.
